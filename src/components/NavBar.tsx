@@ -72,7 +72,7 @@ export function NavBar() {
       <div className="container mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-3">
         <a href="#hero" className="flex items-center gap-2 font-mono text-sm">
           <span className="inline-block h-2.5 w-2.5 animate-pulse rounded-full bg-primary" />
-          <span className="font-semibold tracking-widest">MERCER</span>
+          <span className="font-semibold tracking-widest">SUJAL</span>
           <AnimatePresence mode="wait">
             <motion.span
               key={mode}

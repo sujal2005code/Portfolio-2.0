@@ -11,13 +11,13 @@ import { ContactSection } from "@/components/ContactSection";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Alex Mercer — DevOps & Security Engineer" },
+      { title: "Sujal Maity — DevOps & Security Engineer" },
       {
         name: "description",
         content:
-          "Portfolio of Alex Mercer — DevOps and Security Engineer. Switch modes to explore infrastructure work or threat defense operations.",
+          "Portfolio of Sujal Maity — DevOps and Security Engineer. Switch modes to explore infrastructure work or threat defense operations.",
       },
-      { property: "og:title", content: "Alex Mercer — DevOps & Security Engineer" },
+      { property: "og:title", content: "Sujal Maity — DevOps & Security Engineer" },
       {
         property: "og:description",
         content:
@@ -43,7 +43,7 @@ function Index() {
         </main>
         <footer className="border-t border-border py-8 text-center font-mono text-xs text-muted-foreground">
           <span className="text-primary">●</span> system nominal · © {new Date().getFullYear()}{" "}
-          mercer.dev
+          sujal.dev
         </footer>
         <TransitionOverlay />
       </div>

@@ -18,19 +18,29 @@ export function AboutSection() {
         >
           <p className="md:col-span-2 text-lg leading-relaxed text-muted-foreground">
             {mode === "security"
-              ? "I think like an attacker so I can defend like a pro. From building detection pipelines to leading incident response under pressure — I keep adversaries out and customers safe. Calm under fire, ruthless about visibility."
-              : "I treat infrastructure as a product: reliable, observable, and easy to evolve. I’ve built platforms used by hundreds of engineers, automating the boring parts so teams can ship fast without breaking things."}
+              ? "I approach security by understanding how systems can be tested and protected in controlled environments. I’ve worked on hands-on labs involving network scanning, traffic analysis, and firewall configuration."
+              : "I build and experiment with cloud infrastructure and CI/CD pipelines using AWS free tier and open-source tools. Focused on understanding how systems scale, deploy, and stay reliable."}
           </p>
           <ul className="space-y-3 font-mono text-sm">
             {(mode === "security"
-              ? ["MITRE ATT&CK fluent", "OSCP · CRTP", "On-call lead, Tier 3", "Public CVE researcher"]
-              : ["CKA · AWS Pro", "Platform engineering lead", "Open-source maintainer", "On-call architect"]).map(
-              (i) => (
-                <li key={i} className="flex items-center gap-3 border border-border bg-card/60 px-3 py-2">
-                  <span className="h-2 w-2 rounded-full bg-primary" /> {i}
-                </li>
-              ),
-            )}
+              ? [
+                  "Network Security Basics",
+                  "TryHackMe Learner",
+                  "pfSense Lab Builder",
+                  "Blue Team Beginner",
+                ]
+              : [
+                  "AWS Free Tier Projects",
+                  "Docker (Basic)",
+                  "CI/CD with GitHub Actions",
+                  "Linux & Networking Learner",
+                ]).map(
+                (i) => (
+                  <li key={i} className="flex items-center gap-3 border border-border bg-card/60 px-3 py-2">
+                    <span className="h-2 w-2 rounded-full bg-primary" /> {i}
+                  </li>
+                ),
+              )}
           </ul>
         </motion.div>
       </AnimatePresence>
